@@ -1,0 +1,30 @@
+ANTES DE TUDO
+
+npm i   -> instalar as dependencias
+.env    -> refazer depois de baixar do GitHub
+
+
+
+
+arquivo .env
+
+DB_HOST=127.0.0.1
+DB_USER=root
+DB_PASSWORD=aluno
+DB_DATABASE=crud_ts
+DB_PORT=3302
+
+
+
+
+
+PARA RODAR O SERVIDOR UTILIZAR O COMANDO
+
+npx ts-node src/app.ts
+
+
+GET     ROTA METODO
+DELETE  ROTA METODO
+
+POST    ROTA METODO BODY HEADERS
+PUT     ROTA METODO BODY HEADERS
